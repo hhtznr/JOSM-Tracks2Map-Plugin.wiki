@@ -24,7 +24,7 @@ As the plugin may open a number of GPX track layers and GPX marker layers at a t
 ![Tracks2Map - Preferences](https://github.com/hhtznr/JOSM-Tracks2Map-Plugin/assets/57875126/8c9a5672-cf3b-481f-b88f-b9f6d51d08b9)
 
 ### Configuration options
- Option                | Default  | Description |
+| Option               | Default  | Description |
 | -------------------- | -------- | ----------- |
 | GPX Track Directory  | null     | Path of the directory where the recorded or gathered GPX tracks are located. |
 | Recursive            | true     | If enabled, the plugin will work on subdirectories recursively. |
